@@ -22,4 +22,4 @@
 | [データ設計書](docs/DATA_DESIGN.md) | テーブル定義 |
 | [ADR](https://github.com/kenyamaneko/overload-party-common/tree/main/docs/adr)（commonリポジトリ） | 設計判断の背景・理由・結果 |
 | [システム構成図](https://github.com/kenyamaneko/overload-party-common#システム構成図)（commonリポジトリ） | Overload Party 全体の構成図 |
-| [テスト観点カタログ](https://kenyamaneko.github.io/overload-party-news/) | テスト名から自動生成した、テスト済みの観点一覧 |
+| [テストケースカタログ](https://kenyamaneko.github.io/overload-party-news/) | テスト名から自動生成した、テスト済みの振る舞い一覧 |
